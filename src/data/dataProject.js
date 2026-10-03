@@ -142,7 +142,7 @@ const DataProject = [
     {
         id: 'web-arsip-surat',
         Nama: 'Web Arsip Surat',
-        Deskripsi:`Website ini merupakan website dashboard yang difungsikan untuk mendigitalisasi proses pengarsipan surat. Fitur yang terdapat dalam website ini berupa pencarian, pengelompokan, penyaringan hingga memberikan detail informasi setiap surat yang ada.`,
+        Deskripsi:`Website ini merupakan website dashboard yang difungsikan untuk mendigitalisasi proses pengarsipan surat. Fitur yang terdapat dalam website ini berupa pencarian, pengelompokan, penyaringan hingga memberikan detail informasi setiap surat.`,
         Tools:'ReactJS, NodeJS, TailwindCSS, Mysql',
         Mitra:'Dinas Pemuda dan Olahraga Provinsi Kalimantan Timur dan Kantor Desa Bunga Putih',
         Link:'',

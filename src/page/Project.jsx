@@ -86,7 +86,7 @@ export default function Project() {
     <Link to={`/project/${item.id}`} key={idx}>
       <motion.div
         variants={cardVariants}
-        className="glass rounded-2xl overflow-hidden flex flex-col lg:flex-row hover:border-blue-500/50 hover:shadow-[0_0_15px_rgba(59,130,246,0.15)] transition-all duration-300 border border-white/10 group"
+        className="glass rounded-2xl overflow-hidden flex flex-col lg:flex-row mb-7 hover:border-blue-500/50 hover:shadow-[0_0_15px_rgba(59,130,246,0.15)] transition-all duration-300 border border-white/10 group"
         data-aos="fade-up"
       >
         <div className="w-full lg:w-[500px] h-56 lg:h-auto overflow-hidden shrink-0">
@@ -135,50 +135,50 @@ export default function Project() {
     </Link>
   );
 
-  const renderEventCard = (item, idx) => (
-    <Link to={`/project/${item.id}`} key={idx}>
-      <motion.div
-        variants={cardVariants}
-        className="glass rounded-2xl overflow-hidden flex flex-col hover:border-blue-500/50 hover:shadow-[0_0_15px_rgba(59,130,246,0.15)] transition-all duration-300 border border-white/10 group"
-        data-aos="fade-up"
-      >
-        <div className="relative">
-          <div className="h-48 overflow-hidden">
-            <img
-              src={imgSrc(item)}
-              alt={item.Nama}
-              className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-            />
-          </div>
-          <div className="absolute top-3 right-3 bg-indigo-500/90 text-white text-xs font-semibold px-3 py-1 rounded-full shadow-md backdrop-blur-sm">
-            EVENT
-          </div>
-        </div>
-        <div className="p-6 flex flex-col flex-grow">
-          <div className="flex justify-between items-center">
-            <h3 className="text-lg font-bold text-white mb-2">{item.Nama}</h3>
-            <h4 className="text-sm text-slate-200/50 leading-relaxed font-medium">{item.Mitra || 'Personal Project'}</h4>
-          </div>
-          <p className="text-sm text-slate-300 leading-relaxed mb-6 flex-grow">
-            {item.Deskripsi}
-          </p>
-          <div className="flex justify-between items-end mt-auto pt-4 border-t border-white/10">
-            <div className="flex-1">
-              <p className="text-xs text-slate-400 mb-1">Tools</p>
-              <p className="text-[10px] font-medium text-blue-300">{item.Tools}</p>
-            </div>
-            {item.Link && (
-              <span
-                className="px-4 py-2 text-sm font-medium text-white glass border border-white/20 rounded-lg hover:bg-white/10 transition-colors shrink-0 ml-4"
-              >
-                Demo
-              </span>
-            )}
-          </div>
-        </div>
-      </motion.div>
-    </Link>
-  );
+  // const renderEventCard = (item, idx) => (
+  //   <Link to={`/project/${item.id}`} key={idx}>
+  //     <motion.div
+  //       variants={cardVariants}
+  //       className="glass rounded-2xl overflow-hidden flex flex-col hover:border-blue-500/50 hover:shadow-[0_0_15px_rgba(59,130,246,0.15)] transition-all duration-300 border border-white/10 group"
+  //       data-aos="fade-up"
+  //     >
+  //       <div className="relative">
+  //         <div className="h-48 overflow-hidden">
+  //           <img
+  //             src={imgSrc(item)}
+  //             alt={item.Nama}
+  //             className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+  //           />
+  //         </div>
+  //         <div className="absolute top-3 right-3 bg-indigo-500/90 text-white text-xs font-semibold px-3 py-1 rounded-full shadow-md backdrop-blur-sm">
+  //           EVENT
+  //         </div>
+  //       </div>
+  //       <div className="p-6 flex flex-col flex-grow">
+  //         <div className="flex justify-between items-center">
+  //           <h3 className="text-lg font-bold text-white mb-2">{item.Nama}</h3>
+  //           <h4 className="text-sm text-slate-200/50 leading-relaxed font-medium">{item.Mitra || 'Personal Project'}</h4>
+  //         </div>
+  //         <p className="text-sm text-slate-300 leading-relaxed mb-6 flex-grow">
+  //           {item.Deskripsi}
+  //         </p>
+  //         <div className="flex justify-between items-end mt-auto pt-4 border-t border-white/10">
+  //           <div className="flex-1">
+  //             <p className="text-xs text-slate-400 mb-1">Tools</p>
+  //             <p className="text-[10px] font-medium text-blue-300">{item.Tools}</p>
+  //           </div>
+  //           {item.Link && (
+  //             <span
+  //               className="px-4 py-2 text-sm font-medium text-white glass border border-white/20 rounded-lg hover:bg-white/10 transition-colors shrink-0 ml-4"
+  //             >
+  //               Demo
+  //             </span>
+  //           )}
+  //         </div>
+  //       </div>
+  //     </motion.div>
+  //   </Link>
+  // );
 
   return (
     <section className="px-6 lg:px-16 py-12 min-h-screen max-w-[1500px] mx-auto">
