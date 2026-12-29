@@ -9,6 +9,7 @@ import bungaputih from '../assets/Project/bungaputih.png';
 import sikab from '../assets/Project/sikab.png';
 import githubDashboard from '../assets/Project/project-dashboard.jpeg';
 import helpdesk from '../assets/Project/helpdesk.jpeg';
+import pesawat_sederhana from '../assets/Project/pesawat-sederhana.png';
 
 const DataProject = [
     {
@@ -199,6 +200,18 @@ const DataProject = [
         Tipe:'Recent',
         Tahun: '2026',
         Gambar:helpdesk,
+    },
+    {
+        id: 'pesawat-sederhana',
+        Nama: 'Interactive Education Simple Machines',
+        Deskripsi:`Website interaktif untuk membantu proses belajar materi fisika tentang pesawat sederhana.`,
+        Tools:'React Vite JS, Tailwind CS',
+        Link:'https://pesawat-sederhana-al-auliya.netlify.app/',
+        Mitra:'INFORSA UNMUL',
+        Github:'https://github.com/zakifauzanr/interactive-teaching',
+        Tipe:'Recent',
+        Tahun: '2026',
+        Gambar:pesawat_sederhana,
     },
 
 ]
