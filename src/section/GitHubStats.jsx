@@ -38,7 +38,7 @@ export default function GitHubStats() {
           <span className="pill-light">About · GitHub</span>
         </div>
         <h2 className="mx-auto mt-6 max-w-3xl text-center font-display text-3xl uppercase leading-[0.95] sm:text-4xl lg:text-5xl">
-          Open source, consistent commits <span className="text-accent">&</span> real projects.
+          Real-World Project, Solutions Through Code <span className="text-accent">&</span> Continuous Learning.
         </h2>
 
         <div
