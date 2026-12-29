@@ -15,8 +15,7 @@ const DataProject = [
     {
         id: 'dashboard-performance-inforsa',
         Nama: 'Dashboard Performance INFORSA',
-        Deskripsi:`Sistem Dashboard berbasis Website yang bertujuan untuk memantau dan menganalisis kinerja anggota 
-        dan struktur organisasi selama satu periode.`,
+        Deskripsi:`A web-based dashboard system designed to monitor and analyze the performance of members and the organizational structure over a period.`,
         Tools:'React Vite JS, MySql, Tailwind CS, NodeJS, Express',
         Link:'https://dashboard.inforsa-unmul.org',
         Mitra:'INFORSA UNMUL',
@@ -28,8 +27,7 @@ const DataProject = [
     {
         id: 'inforsa-website',
         Nama: 'INFORSA Website',
-        Deskripsi:`Official Website INFORSA yang berada dibawah naungan 
-        program studi Sistem Informasi di Fakultas Teknik, Universitas Mulawarman.`,
+        Deskripsi:`Official website of INFORSA, the Information Systems student association under the Information Systems Study Program, Faculty of Engineering, Mulawarman University.`,
         Tools:'React Vite JS, MySql, Tailwind CS, NodeJS, Express',
         Link:'https://inforsa-unmul.org',
         Mitra:'INFORSA UNMUL',
@@ -41,58 +39,55 @@ const DataProject = [
     {
         id: 'like-news',
         Nama: 'Like News',
-        Deskripsi:`Like News merupakan website project akhir pada Studi Indepenten di mitra Hacktiv8 
-        dimana memungkinkan pengguna untuk mengakses berita, menyimpan dan membaca berita yang ada pada API yang disediakan.`,
+        Deskripsi:`Like News is the final project of the Independent Study program at Hacktiv8, allowing users to access, save, and read news from the provided API.`,
         Tools:'React Vite JS, API, Tailwind CSS',
         Link:'',
         Mitra:'Hacktiv8',
         Github:'https://github.com/final-project-satu/like-news',
-        Tipe:'Studi Independen',
+        Tipe:'Independent Study',
         Tahun: '2023',
         Gambar:likenews,
     },
     {
         id: 'e-commerce',
         Nama: 'E-Commerce',
-        Deskripsi:`Website E-Commerce ini adalah project akhir kedua pada Studi Independen di Hacktiv8 dimana pengguna bisa
-        Membeli dan memasukkan barang ke keranjang. Ini juga menerapkan redux untuk media penyimpanan sementara.`,
+        Deskripsi:`This E-Commerce website was the second final project in the Hacktiv8 Independent Study program, where users can purchase items and add them to a cart. It also uses Redux for temporary state management.`,
         Tools:'React Vite JS, API, Tailwind CSS',
         Link:'',
         Mitra:'Hacktiv8',
         Github:'https://github.com/FP-2/fp-2-ecommerce',
-        Tipe:'Studi Independen',
+        Tipe:'Independent Study',
         Tahun: '2023',
         Gambar:ecommerce,
     },
     {
         id: 'hotel-mobile-app',
         Nama: 'Hotel Mobile App',
-        Deskripsi:`Project ketiga Studi Independen Hacktiv8 yang membuat sebuah aplikasi mobile bertema booking hotel dimana ini menggunakan React Native.`,
+        Deskripsi:`The third Hacktiv8 Independent Study project: a hotel booking mobile app built with React Native.`,
         Tools: 'React Native',
         Link:'',
         Mitra:'Hacktiv8',
         Github:'https://github.com/FP3-Hacktiv/react-native-hotel-app',
-        Tipe:'Studi Independen',
+        Tipe:'Independent Study',
         Tahun: '2023',
         Gambar:null,
     },
     {
         id: 'hotel-mobile-app-v2',
         Nama: 'Hotel Mobile App v2',
-        Deskripsi:`Project Praktikum Mobile yang membuat sebuah aplikasi mobile bertema booking hotel dimana ini menggunakan Flutter dan Sql Lite.`,
+        Deskripsi:`A mobile practicum project: a hotel booking mobile app built with Flutter and SQLite.`,
         Tools: 'Flutter',
         Link:'',
         Mitra:'',
         Github:'https://github.com/FP3-Hacktiv/react-native-hotel-app',
-        Tipe:'Studi Independen',
+        Tipe:'Independent Study',
         Tahun: '2024',
         Gambar:null,
     },
     {
         id: 'insevent-website',
         Nama: 'INSEVENT Website',
-        Deskripsi:`INSEVENT (Information System Event) merupakan sebuah kegiatan tahunan yang diselenggarakan oleh 
-        program studi Sistem Informasi di Fakultas Teknik, Universitas Mulawarman.`,
+        Deskripsi:`INSEVENT (Information System Event) is an annual event organized by the Information Systems Study Program, Faculty of Engineering, Mulawarman University.`,
         Tools:'React JS, Bootstrap',
         Link:'https://insevent.inforsa-unmul.org',
         Github:'',
@@ -104,8 +99,7 @@ const DataProject = [
     {
         id: 'our-news',
         Nama: 'Our News',
-        Deskripsi:`My News merupakan sebuah platform berita berbasis website dimana terdapat multirole dalam website ini. 
-        Pengguna bisa memilih akan bertindak sebagai writer admin atau user yang menikmati berita saja.`,
+        Deskripsi:`Our News is a web-based news platform with multiple roles. Users can act as a writer, an admin, or a reader who simply enjoys the news.`,
         Tools:'PHP, MySql, Bootstrap, Ajax',
         Link:'',
         Mitra:'',
@@ -117,8 +111,7 @@ const DataProject = [
     {
         id: 'kilang-beach',
         Nama: 'KilangBeach',
-        Deskripsi:`Kilang Beach merupakan website project yang membawakan nuansa wisata pantai. Web ini bertujuan memudahkan wisatawan dalam mengetahui informasi mengenai pantai kilang di Kota Balikpapan. 
-        Selain itu juga diberikan informasi mengenai resto terdekat, hotel terdekat dan lain sebagainya.`,
+        Deskripsi:`Kilang Beach is a website project with a coastal tourism theme. It helps tourists find information about Kilang Beach in Balikpapan, as well as nearby restaurants, hotels, and more.`,
         Tools:'ReactJS, Bootstrap',
         Link:'https://kilang-beach.netlify.app',
         Github:'',
@@ -130,8 +123,7 @@ const DataProject = [
     {
         id: 'sikab-kaltim',
         Nama: 'Sikab Kaltim',
-        Deskripsi:`Website ini merupakan website yang ditujukan untuk menampilkan berbagai macam burung endemik khas kalimantan timur. Website ini memiliki fitur seperti
-                    Pencarian informasi, Pemberian informasi habitat, hingga galeri burung.`,
+        Deskripsi:`A website showcasing various endemic bird species native to East Kalimantan. It includes features such as information search, habitat information, and a bird gallery.`,
         Tools:'ReactJS, NodeJS, TailwindCSS, Mysql',
         Mitra:'',
         Link:'https://sikab-kaltim.netlify.app/',
@@ -142,10 +134,10 @@ const DataProject = [
     },
     {
         id: 'web-arsip-surat',
-        Nama: 'Web Arsip Surat',
-        Deskripsi:`Website ini merupakan website dashboard yang difungsikan untuk mendigitalisasi proses pengarsipan surat. Fitur yang terdapat dalam website ini berupa pencarian, pengelompokan, penyaringan hingga memberikan detail informasi setiap surat.`,
+        Nama: 'Mail Archive Website',
+        Deskripsi:`A dashboard website designed to digitize the mail archiving process. It includes search, grouping, filtering, and detailed information for each letter.`,
         Tools:'ReactJS, NodeJS, TailwindCSS, Mysql',
-        Mitra:'Dinas Pemuda dan Olahraga Provinsi Kalimantan Timur dan Kantor Desa Bunga Putih',
+        Mitra:'East Kalimantan Provincial Youth and Sports Office and Bunga Putih Village Office',
         Link:'',
         Github:'https://github.com/zackoflonely/BungaPutih_Arsip',
         Tipe:'Recent',
@@ -155,7 +147,7 @@ const DataProject = [
     {
         id: 'dashboard-tracking-contract',
         Nama: 'Dashboard Performances Tracking Contract',
-        Deskripsi:`Website Dashboard yang ditujukan untuk menampilkan dan mengelola informasi performa account manager.`,
+        Deskripsi:`A dashboard website designed to display and manage account manager performance information.`,
         Tools:'Laravel, Bootstrap, Nginx, Mysql',
         Mitra:'Telkom Witel Kaltimtara',
         Link:'',
@@ -167,7 +159,7 @@ const DataProject = [
     {
         id: 'hris',
         Nama: 'HRIS',
-        Deskripsi:`Website yang ditujukan untuk pengelolaan sumber daya manusia dalam sebuah perusahaan.`,
+        Deskripsi:`A website designed for human resource management within a company.`,
         Tools:'ReactTSX, NestJS, TailwindCSS, PostgreSQL',
         Mitra:'PT. UPSENSE Teknologi Indonesia',
         Link:'',
@@ -179,7 +171,7 @@ const DataProject = [
     {
         id: 'project-monitoring',
         Nama: 'Project Monitoring',
-        Deskripsi:`Website yang bertujuan menjadi monitoring progress, task, commit, hingga CI CD dari project perusahaan.`,
+        Deskripsi:`A website for monitoring project progress, tasks, commits, and CI/CD pipelines for company projects.`,
         Tools:'NextJS, TailwindCSS, SQL Lite',
         Mitra:'',
         Link:'',
@@ -192,7 +184,7 @@ const DataProject = [
     {
         id: 'helpdesk',
         Nama: 'IT Helpdesk',
-        Deskripsi:`Website yang digunakan sebagai platform untuk memanajemen tiket bantuan seputar IT seperti masalah software dan hardware.`,
+        Deskripsi:`A platform for managing IT support tickets related to software and hardware issues.`,
         Tools:'Laravel, TailwindCSS, PostgreSql, Jquery, Datatable',
         Mitra:'Petrolog Indah',
         Link:'',
@@ -204,7 +196,7 @@ const DataProject = [
     {
         id: 'pesawat-sederhana',
         Nama: 'Interactive Education Simple Machines',
-        Deskripsi:`Website interaktif untuk membantu proses belajar materi fisika tentang pesawat sederhana.`,
+        Deskripsi:`An interactive website to help students learn physics topics about simple machines.`,
         Tools:'React Vite JS, Tailwind CS',
         Link:'https://pesawat-sederhana-al-auliya.netlify.app/',
         Mitra:'INFORSA UNMUL',

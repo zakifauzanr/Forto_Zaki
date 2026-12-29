@@ -49,7 +49,7 @@ const DataExperience = [
     {
       id: 4,
       role: "IT Support",
-      company: "UPTD DISPORA Provinsi Kalimantan Timur",
+      company: "UPTD DISPORA East Kalimantan Province",
       period: "Feb - Apr 2024",
       isCurrent: false,
       logo: dispora,

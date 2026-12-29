@@ -9,15 +9,15 @@ const cards = [
         title: 'Organization',
         items: [
             'Information System Association',
-            'Gerakan Mengajar Desa Kalimantan Timur',
-            'Badan Eksekutif Mahasiswa Fakultas Teknik',
+            'East Kalimantan Village Teaching Movement',
+            'Student Executive Board, Faculty of Engineering',
         ],
     },
     {
         image: zaki,
         title: 'Volunteer',
         items: [
-            'Gerakan Mengajar Desa Kalimantan Timur',
+            'East Kalimantan Village Teaching Movement',
             'Earth Hour Balikpapan',
         ],
     },
@@ -26,7 +26,7 @@ const cards = [
         title: 'International Conference',
         items: [
             'Delegates of Istanbul Youth Summit 2021',
-            'Delegates of International Wonderfull Education 2021',
+            'Delegates of International Wonderful Education 2021',
         ],
     },
 ];

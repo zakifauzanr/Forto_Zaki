@@ -64,7 +64,7 @@ export default function Project() {
     DataProject.filter((item) => item.Tipe === 'Recent')
   );
   const others = withoutHighlight(
-    DataProject.filter((item) => ['Studi Independen', 'Trial Project'].includes(item.Tipe))
+    DataProject.filter((item) => ['Independent Study', 'Trial Project'].includes(item.Tipe))
   );
 
   return (
@@ -73,7 +73,7 @@ export default function Project() {
         ghost="Archive"
         label="All work"
         title="All Projects"
-        description="Kumpulan project yang telah saya kerjakan — organisasi, perusahaan, dan eksperimen pribadi."
+        description="A collection of projects I've worked on — organizations, companies, and personal experiments."
       />
 
       <div className="grid grid-cols-2 gap-4 lg:gap-5">
@@ -161,10 +161,10 @@ export default function Project() {
             Let&apos;s work together<span>|</span>
           </p>
           <h2 className="mt-3 font-display text-3xl uppercase leading-[0.95] lg:text-5xl">
-            Tertarik dengan hasil kerja saya?
+            Interested in my work?
           </h2>
           <p className="mt-3 max-w-xl text-sm leading-relaxed text-white">
-            Hubungi saya untuk kolaborasi, proyek freelance, atau pertanyaan seputar teknologi.
+            Reach out for collaborations, freelance projects, or questions about technology.
           </p>
         </div>
         <a

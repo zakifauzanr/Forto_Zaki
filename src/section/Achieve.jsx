@@ -6,23 +6,23 @@ const achievements = [
     title: "Top Mentees Outstanding Performances",
     date: "4 Aug 2025",
     points: [
-      "Top 20 out of 200 Mentees Digistar Internship On Telkom Indonesia."
+      "Top 20 out of 200 mentees in the Digistar Internship program at Telkom Indonesia."
     ]
   },
   {
     title: "Delegates of Istanbul Youth Summit",
     date: "21 Apr 2021 – 23 Apr 2021",
     points: [
-      "Selected of 600 registrant",
-      "Create a Project about Guru Penggerak"
+      "Selected from 600 applicants",
+      "Created a project about the Guru Penggerak program"
     ]
   },
   {
-    title: "Delegates of International Wonderfull Education",
+    title: "Delegates of International Wonderful Education",
     date: "23 Apr 2021 – 24 Apr 2021",
     points: [
-      "Be a delegation on International Young Conference on Istanbul Turkey.",
-      "Bring education issue from Indonesia to stakeholder on this program"
+      "Served as a delegate at the International Youth Conference in Istanbul, Turkey.",
+      "Brought Indonesian education issues to stakeholders in the program"
     ]
   }
 ];

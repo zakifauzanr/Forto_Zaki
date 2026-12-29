@@ -13,8 +13,8 @@ export default function ExperiencePage() {
       company: "PT UPSENSE Teknologi Indonesia",
       period: "Oct 2025 - Present",
       description: [
-        "Mengelola dan memelihara aplikasi web berbasis Laravel, mengembangkan fitur baru dan peningkatan sesuai kebutuhan klien.",
-        "Berpartisipasi aktif dalam rapat proyek dan memberikan rekomendasi teknis untuk meningkatkan performa dan UX sistem.",
+        "Maintain and support Laravel-based web applications, developing new features and improvements based on client requirements.",
+        "Actively participate in project meetings and provide technical recommendations to improve system performance and UX.",
       ],
       media: ["/images/upsense-1.jpg", "/images/upsense-2.jpg"],
     },
@@ -24,21 +24,21 @@ export default function ExperiencePage() {
       company: "Telkom Indonesia",
       period: "Feb - Aug 2025",
       description: [
-        "Mengembangkan dan memelihara dashboard internal untuk memonitor data kontrak perusahaan.",
-        "Menangani dua proyek full-stack website dan satu bot Telegram pengingat kontrak.",
-        "Melakukan migrasi lebih dari 10.000 data ke MySQL dengan menjaga integritas dan konsistensi.",
+        "Developed and maintained an internal dashboard to monitor company contract data.",
+        "Handled two full-stack website projects and one Telegram bot for contract reminders.",
+        "Migrated more than 10,000 data entries to MySQL while maintaining data integrity and consistency.",
       ],
       media: ["/images/telkom-1.jpg", "/images/telkom-2.jpg"],
     },
     {
       id: 3,
       role: "IT Support",
-      company: "UPTD DISPORA Provinsi Kalimantan Timur",
+      company: "UPTD DISPORA East Kalimantan Province",
       period: "Feb - Apr 2024",
       description: [
-        "Melakukan audit inventaris dan registrasi surat internal.",
-        "Merancang dan mengembangkan sistem arsip berbasis web untuk digitalisasi dokumen organisasi.",
-        "Melakukan analisis regulasi terbaru dan menyampaikan hasilnya kepada staf terkait.",
+        "Conducted inventory audits and internal mail registration.",
+        "Designed and developed a web-based archive system to digitize organizational documents.",
+        "Analyzed the latest regulations and presented the findings to relevant staff.",
       ],
       media: ["/images/dispora-1.jpg"],
     },
@@ -48,9 +48,9 @@ export default function ExperiencePage() {
       company: "Mulawarman University",
       period: "Feb - May 2024",
       description: [
-        "Mengembangkan dan menyampaikan kurikulum praktikum Web Programming untuk 40+ mahasiswa.",
-        "Mengajarkan HTML, CSS, JavaScript, PHP, dan Bootstrap dengan pendekatan real-world.",
-        "Merancang proyek akhir yang melatih problem-solving dan teamwork.",
+        "Developed and delivered the Web Programming practicum curriculum for 40+ students.",
+        "Taught HTML, CSS, JavaScript, PHP, and Bootstrap with a real-world approach.",
+        "Designed final projects that trained problem-solving and teamwork.",
       ],
       media: ["/images/lab-web-1.jpg", "/images/lab-web-2.jpg"],
     },
@@ -60,9 +60,9 @@ export default function ExperiencePage() {
       company: "Mulawarman University",
       period: "Aug - Dec 2024",
       description: [
-        "Membimbing mahasiswa baru dalam 8 sesi praktikum pengantar teknologi informasi.",
-        "Mengajarkan Microsoft Word, Excel, dan Canva sebagai dasar keterampilan digital.",
-        "Mendesain proyek akhir yang menggabungkan pengolahan data dan desain visual.",
+        "Mentored first-year students across 8 introductory information technology practicum sessions.",
+        "Taught Microsoft Word, Excel, and Canva as foundational digital skills.",
+        "Designed final projects combining data processing and visual design.",
       ],
       media: ["/images/lab-it-1.jpg"],
     },
@@ -89,7 +89,7 @@ export default function ExperiencePage() {
         ghost="Journey"
         label="Career"
         title="Professional Experience"
-        description="Menampilkan pengalaman kerja dan kontribusi profesional dalam bidang teknologi"
+        description="A showcase of professional work experience and contributions in technology"
       />
 
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-5">

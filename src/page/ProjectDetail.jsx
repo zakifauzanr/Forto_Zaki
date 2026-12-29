@@ -43,7 +43,7 @@ export default function ProjectDetail() {
           404<span className="text-accent">|</span>
         </p>
         <h1 className="mt-4 font-display text-4xl uppercase leading-none sm:text-5xl">Project Not Found</h1>
-        <p className="mt-4 text-sm text-ink/60">Project yang kamu cari tidak ditemukan.</p>
+        <p className="mt-4 text-sm text-ink/60">The project you&apos;re looking for could not be found.</p>
         <Link to="/all-project" className="pill-dark mt-8">
           <ArrowLeft size={16} /> Back to Projects
         </Link>
@@ -67,7 +67,7 @@ export default function ProjectDetail() {
         className="group flex items-center gap-2 text-sm font-semibold text-ink/55 transition-colors hover:text-ink"
       >
         <ArrowLeft size={16} className="transition-transform group-hover:-translate-x-1" />
-        Kembali
+        Back
       </button>
 
       <motion.div
@@ -101,7 +101,7 @@ export default function ProjectDetail() {
         <div className="space-y-4 lg:col-span-2">
           <div className="card p-6 lg:p-8">
             <h2 className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.2em] text-ink/55">
-              <Layers size={15} className="text-accent" /> Deskripsi Project
+              <Layers size={15} className="text-accent" /> Project Description
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-ink/70 lg:text-base">{project.Deskripsi}</p>
           </div>
@@ -119,11 +119,11 @@ export default function ProjectDetail() {
 
         <div className="space-y-4">
           <div className="card p-6">
-            <h2 className="text-[11px] font-bold uppercase tracking-[0.2em] text-ink/55">Info Project</h2>
+            <h2 className="text-[11px] font-bold uppercase tracking-[0.2em] text-ink/55">Project Info</h2>
             <div className="mt-5 space-y-4">
-              <InfoRow icon={<Calendar size={15} />} label="Tahun" value={project.Tahun} />
-              <InfoRow icon={<Users size={15} />} label="Mitra" value={project.Mitra || 'Personal Project'} />
-              <InfoRow icon={<Layers size={15} />} label="Kategori" value={project.Tipe} />
+              <InfoRow icon={<Calendar size={15} />} label="Year" value={project.Tahun} />
+              <InfoRow icon={<Users size={15} />} label="Partner" value={project.Mitra || 'Personal Project'} />
+              <InfoRow icon={<Layers size={15} />} label="Category" value={project.Tipe} />
             </div>
           </div>
 
@@ -141,7 +141,7 @@ export default function ProjectDetail() {
                 </a>
               ) : (
                 <span className="flex w-full items-center justify-center gap-2 rounded-full bg-ink/5 px-4 py-2.5 text-sm font-semibold text-ink/35">
-                  <ExternalLink size={15} /> Demo Tidak Tersedia
+                  <ExternalLink size={15} /> Demo Not Available
                 </span>
               )}
               {project.Github ? (
@@ -155,7 +155,7 @@ export default function ProjectDetail() {
                 </a>
               ) : (
                 <span className="flex w-full items-center justify-center gap-2 rounded-full bg-ink/5 px-4 py-2.5 text-sm font-semibold text-ink/35">
-                  <Github size={15} /> Repo Tidak Publik
+                  <Github size={15} /> Private Repository
                 </span>
               )}
             </div>
@@ -165,7 +165,7 @@ export default function ProjectDetail() {
 
       {relatedProjects.length > 0 && (
         <div className="mt-16">
-          <SectionTitle ghost="Related" label="More like this" title="Project Serupa" />
+          <SectionTitle ghost="Related" label="More like this" title="Related Projects" />
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-5">
             {relatedProjects.map((item) => (
               <ProjectCard key={item.id} item={item} />
