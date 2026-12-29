@@ -1,27 +1,37 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-/* index.css */
-body {
-  font-family: 'Poppins', sans-serif;
-}
-.glass {
-  background: rgba(255, 255, 255, 0.1);
-  border-radius: 1rem;
-  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-}
-@keyframes shine {
-  0% {
-    transform: translateX(-100%);
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
   }
-  100% {
-    transform: translateX(100%);
+  body {
+    @apply bg-mist font-sans text-ink antialiased;
+  }
+  ::selection {
+    @apply bg-primary text-white;
   }
 }
 
-.animate-shine {
-  animation: shine 1s ease-in-out;
+@layer components {
+  .card {
+    @apply rounded-3xl bg-panel ring-1 ring-white/10;
+  }
+  .pill-dark {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-primary-dark;
+  }
+  .pill-light {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-white px-4 py-2 text-xs font-semibold text-mist ring-1 ring-white/20 transition-colors hover:bg-primary hover:text-white;
+  }
+  .icon-circle {
+    @apply inline-flex h-10 w-10 items-center justify-center rounded-full bg-panel text-ink ring-1 ring-white/10 transition-colors hover:bg-primary hover:text-white;
+  }
+  .ghost-word {
+    @apply pointer-events-none absolute left-0 top-0 select-none whitespace-nowrap font-display uppercase leading-[0.8] text-white/10;
+  }
+  .tag {
+    @apply inline-flex items-center rounded-full bg-white/5 px-3 py-1.5 text-xs font-semibold text-ink/70;
+  }
 }

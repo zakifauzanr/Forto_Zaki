@@ -186,6 +186,7 @@ const DataProject = [
         Tipe:'Recent',
         Tahun: '2026',
         Gambar:githubDashboard,
+        Highlight: true,
     },
     {
         id: 'helpdesk',

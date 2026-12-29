@@ -1,5 +1,6 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import { X } from "lucide-react";
 import SectionTitle from "../component/atom/SectionTitle";
 
 export default function ExperiencePage() {
@@ -67,106 +68,120 @@ export default function ExperiencePage() {
     },
   ];
 
-  return (
-    <section className="px-6 lg:px-20 py-12 min-h-screen">
-      <div className="text-center mb-12">
-        <SectionTitle title="Professional Experience" />
-        <p className="text-gray-500 dark:text-gray-400 mt-1 text-sm">
-          Menampilkan pengalaman kerja dan kontribusi profesional dalam bidang teknologi
-        </p>
-      </div>
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
 
-      {/* Grid layout */}
-      <motion.div
-        layout
-        className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 auto-rows-fr"
-      >
-        {experiences.map((exp) => (
-          <motion.div
-            layoutId={exp.id}
+  useEffect(() => {
+    if (!selectedId) return;
+    const onKeyDown = (event) => {
+      if (event.key === "Escape") setSelectedId(null);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [selectedId]);
+
+  const selected = experiences.find((exp) => exp.id === selectedId);
+
+  return (
+    <section className="mx-auto min-h-screen max-w-[1400px] px-5 pb-8 pt-4 lg:px-10">
+      <SectionTitle
+        ghost="Journey"
+        label="Career"
+        title="Professional Experience"
+        description="Menampilkan pengalaman kerja dan kontribusi profesional dalam bidang teknologi"
+      />
+
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-5">
+        {experiences.map((exp, idx) => (
+          <motion.button
+            type="button"
             key={exp.id}
             onClick={() => setSelectedId(exp.id)}
-            className="cursor-pointer bg-white/70 dark:bg-gray-800/60 backdrop-blur-md border border-gray-200 dark:border-gray-700 
-                       rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 p-6"
-            whileHover={{ scale: 1.02 }}
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.3, delay: idx * 0.04 }}
+            className="card flex h-full flex-col p-6 text-left transition-transform hover:-translate-y-1"
           >
-            <div className="flex flex-col h-full justify-between">
-              <div>
-                <h3 className="text-lg font-semibold text-gray-900 dark:text-white">
-                  {exp.role}
-                </h3>
-                <p className="text-sm text-gray-600 dark:text-gray-300 mb-1">
-                  {exp.company}
-                </p>
-                <p className="text-xs text-gray-500 italic">{exp.period}</p>
-              </div>
-              <p className="mt-3 text-gray-700 dark:text-gray-400 text-sm line-clamp-3">
-                {exp.description[0]}
-              </p>
+            <div className="flex items-start justify-between gap-4">
+              <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-ink/55">{exp.period}</p>
+              <span className="font-display text-2xl leading-none text-ink/15" aria-hidden="true">
+                0{idx + 1}
+              </span>
             </div>
-          </motion.div>
+            <h3 className="mt-4 font-display text-2xl uppercase leading-[0.95]">{exp.role}</h3>
+            <p className="mt-2 text-sm font-semibold text-ink/60">{exp.company}</p>
+            <p className="mt-4 line-clamp-3 text-sm leading-relaxed text-ink/60">{exp.description[0]}</p>
+            <span className="mt-auto pt-5 text-[11px] font-bold uppercase tracking-wider text-accent">
+              View details →
+            </span>
+          </motion.button>
         ))}
-      </motion.div>
+      </div>
 
-      {/* Expanded card */}
       <AnimatePresence>
-        {selectedId && (
+        {selected && (
           <motion.div
-            layoutId={selectedId}
-            className="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center z-50 p-4"
+            className="fixed inset-0 z-[60] flex items-center justify-center bg-black/70 p-4"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
             onClick={() => setSelectedId(null)}
+            role="dialog"
+            aria-modal="true"
+            aria-label={selected.role}
           >
             <motion.div
-              onClick={(e) => e.stopPropagation()}
-              className="bg-white dark:bg-gray-900 rounded-3xl max-w-3xl w-full p-8 shadow-2xl border border-gray-200 dark:border-gray-700 overflow-y-auto max-h-[90vh]"
-              initial={{ opacity: 0, y: 50 }}
+              onClick={(event) => event.stopPropagation()}
+              initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: 50 }}
-              transition={{ duration: 0.4 }}
+              exit={{ opacity: 0, y: 20 }}
+              transition={{ duration: 0.25 }}
+              className="card max-h-[90vh] w-full max-w-2xl overflow-y-auto p-6 lg:p-8"
             >
-              {/* Header */}
-              <div className="flex justify-between items-start mb-4">
+              <div className="flex items-start justify-between gap-4">
                 <div>
-                  <h2 className="text-2xl font-semibold text-gray-900 dark:text-white">
-                    {experiences.find((e) => e.id === selectedId)?.role}
-                  </h2>
-                  <p className="text-gray-600 dark:text-gray-300 font-medium">
-                    {experiences.find((e) => e.id === selectedId)?.company}
+                  <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-ink/55">
+                    {selected.period}
                   </p>
-                  <p className="text-sm text-gray-500 italic">
-                    {experiences.find((e) => e.id === selectedId)?.period}
-                  </p>
+                  <h2 className="mt-2 font-display text-3xl uppercase leading-[0.95]">{selected.role}</h2>
+                  <p className="mt-2 text-sm font-semibold text-ink/60">{selected.company}</p>
                 </div>
                 <button
-                  className="text-gray-500 hover:text-gray-700 dark:hover:text-gray-300 text-xl"
+                  type="button"
                   onClick={() => setSelectedId(null)}
+                  aria-label="Close details"
+                  className="icon-circle shrink-0"
                 >
-                  ✕
+                  <X size={16} />
                 </button>
               </div>
 
-              {/* Description */}
-              <ul className="list-disc list-inside space-y-2 text-gray-700 dark:text-gray-300 text-sm leading-relaxed">
-                {experiences
-                  .find((e) => e.id === selectedId)
-                  ?.description.map((d, i) => (
-                    <li key={i}>{d}</li>
-                  ))}
+              <ul className="mt-6 space-y-3 border-t border-white/10 pt-5">
+                {selected.description.map((item, i) => (
+                  <li key={i} className="flex items-start gap-3 text-sm leading-relaxed text-ink/70">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+                    <span>{item}</span>
+                  </li>
+                ))}
               </ul>
 
-              {/* Media */}
-              <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
-                {experiences
-                  .find((e) => e.id === selectedId)
-                  ?.media.map((img, i) => (
+              {selected.media?.length > 0 && (
+                <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
+                  {selected.media.map((img, i) => (
                     <img
                       key={i}
                       src={img}
-                      alt={`media-${i}`}
-                      className="rounded-lg object-cover w-full h-48 hover:scale-105 transition-transform duration-300 shadow-md"
+                      alt={`${selected.role} media ${i + 1}`}
+                      onError={(event) => {
+                        event.currentTarget.style.display = "none";
+                      }}
+                      className="h-48 w-full rounded-2xl object-cover ring-1 ring-white/10"
                     />
                   ))}
-              </div>
+                </div>
+              )}
             </motion.div>
           </motion.div>
         )}

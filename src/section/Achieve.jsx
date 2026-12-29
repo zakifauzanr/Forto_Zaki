@@ -1,62 +1,70 @@
+import { Download } from 'lucide-react';
+import SectionTitle from '../component/atom/SectionTitle';
+
 const achievements = [
+  {
+    title: "Top Mentees Outstanding Performances",
+    date: "4 Aug 2025",
+    points: [
+      "Top 20 out of 200 Mentees Digistar Internship On Telkom Indonesia."
+    ]
+  },
   {
     title: "Delegates of Istanbul Youth Summit",
     date: "21 Apr 2021 – 23 Apr 2021",
     points: [
-      "Lolos seleksi dari 600 pendaftar",
-      "Membuat Project",
-      "Menjalankan projek kelompok bersama tim",
-      "Mempresentasikan projek didepan stakeholder dan pejabat"
+      "Selected of 600 registrant",
+      "Create a Project about Guru Penggerak"
     ]
   },
   {
     title: "Delegates of International Wonderfull Education",
     date: "23 Apr 2021 – 24 Apr 2021",
     points: [
-      "Menjadi delegasi dalam agenda konfrensi international pemuda.",
-      "Membawakan isu pendidikan ke ajang international",
-      "Menganalisis tentang kekurangan dan masalah yang terjadi pada sistem pendidikan di Indonesia"
+      "Be a delegation on International Young Conference on Istanbul Turkey.",
+      "Bring education issue from Indonesia to stakeholder on this program"
     ]
   }
 ];
 
 export default function Achieve() {
     return (
-        <section id="Award" className="mt-20 px-6 lg:px-16 max-w-[1500px] md:w-[1500px] mx-auto" data-aos="fade-up">
-            <div className="mb-12">
-                <h2 className="text-3xl lg:text-4xl font-bold text-white mb-8">Achievements</h2>
-                <div className="flex flex-col gap-6">
-                    {achievements.map((item, idx) => (
-                        <div key={idx} className="glass p-6 lg:p-8 rounded-2xl flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6 hover:border-blue-500/50 hover:shadow-[0_0_15px_rgba(59,130,246,0.15)] transition-all duration-300 border border-white/10">
-                            <div className="flex-1">
-                                <h3 className="text-xl font-bold text-white mb-4">{item.title}</h3>
-                                <ul className="space-y-2">
-                                    {item.points.map((point, i) => (
-                                        <li key={i} className="flex items-start gap-3 text-slate-300">
-                                            <span className="mt-2 w-1.5 h-1.5 rounded-full bg-blue-500 shrink-0"></span>
-                                            <span className="text-[15px] leading-relaxed">{point}</span>
-                                        </li>
-                                    ))}
-                                </ul>
-                            </div>
-                            <div className="lg:text-right shrink-0">
-                                <span className="px-4 py-2 text-sm font-medium text-blue-300 bg-blue-500/10 rounded-full border border-blue-500/20 inline-block">
-                                    {item.date}
-                                </span>
-                            </div>
+        <section id="award" className="mx-auto mt-16 max-w-[1400px] px-5 lg:mt-24 lg:px-10" data-aos="fade-up">
+            <SectionTitle
+                ghost="Achievements"
+                label="Recognition"
+                title="Achievements"
+                action={
+                    <a href="cv/CV_ATS.pdf" download="CV_ATS.pdf" className="pill-dark">
+                        Download CV <Download size={16} />
+                    </a>
+                }
+            />
+
+            <div className="flex flex-col gap-4">
+                {achievements.map((item, idx) => (
+                    <article key={idx} className="card flex flex-col p-6 lg:p-8">
+                        <div className="flex items-start justify-between gap-4">
+                            <span className="font-display text-4xl leading-none text-ink/15" aria-hidden="true">
+                                0{idx + 1}
+                            </span>
+                            <span className="rounded-full bg-ink/5 px-3 py-1.5 text-[11px] font-bold uppercase tracking-wide text-ink/55">
+                                {item.date}
+                            </span>
                         </div>
-                    ))}
-                </div>
-            </div>
-            
-            <div className="flex justify-center mt-10">
-                <a 
-                    href="cv/CV_ATS.pdf" 
-                    download="CV_ATS.pdf"
-                    className="px-6 py-3 rounded-xl border border-white/20 glass hover:bg-white/10 hover:border-white/40 transition-all duration-300 flex items-center gap-2 font-medium text-white shadow-lg"
-                >
-                    Download CV
-                </a>
+                        <h3 className="mt-4 font-display text-2xl uppercase leading-[0.95] lg:text-3xl">
+                            {item.title}
+                        </h3>
+                        <ul className="mt-6 space-y-3 border-t border-white/10 pt-5">
+                            {item.points.map((point, i) => (
+                                <li key={i} className="flex items-start gap-3 text-sm leading-relaxed text-ink/65">
+                                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+                                    <span>{point}</span>
+                                </li>
+                            ))}
+                        </ul>
+                    </article>
+                ))}
             </div>
         </section>
     );

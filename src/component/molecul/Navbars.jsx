@@ -1,151 +1,131 @@
-import React from "react";
-import {
-  Navbar,
-  Typography,
-  IconButton,
-  Collapse,
-} from "@material-tailwind/react";
-import {
-  Home,
-  Briefcase,
-  Award,
-  LayoutGrid,
-  Menu,
-  X,
-} from "lucide-react";
-import { Link } from "react-router-dom";
-import { Link as Linkdom } from 'react-scroll';
- 
+import { useEffect, useState } from "react";
+import { Link, useLocation } from "react-router-dom";
+import { Menu, X, ArrowUpRight } from "lucide-react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faGithub, faLinkedin } from "@fortawesome/free-brands-svg-icons";
+
+const links = [
+  { label: "Home", to: "/#home" },
+  { label: "Experience", to: "/#work" },
+  { label: "Skills", to: "/#skills" },
+  { label: "Projects", to: "/#projects" },
+  { label: "Contact", to: "/#contact" },
+];
+
+const socials = [
+  { label: "GitHub", href: "https://github.com/zakifauzanr", icon: faGithub },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/zaki-fauzan-rabbani/", icon: faLinkedin },
+];
+
 export default function Navbars() {
-  const [openNav, setOpenNav] = React.useState(false);
-  const [active, setActive] = React.useState("home");
+  const [openNav, setOpenNav] = useState(false);
+  const location = useLocation();
 
-  const navItemBase =
-  "flex items-center gap-2 px-4 py-2 rounded-full transition-all duration-300 cursor-pointer";
+  useEffect(() => {
+    setOpenNav(false);
+  }, [location.pathname, location.hash]);
 
-  const navItemActive =
-    "bg-blue-600 text-white shadow-lg";
-
-  const navItemInactive =
-    "text-gray-400 hover:text-white";
-
- 
-  React.useEffect(() => {
-    window.addEventListener(
-      "resize",
-      () => window.innerWidth >= 960 && setOpenNav(false),
-    );
+  useEffect(() => {
+    const onResize = () => {
+      if (window.innerWidth >= 1024) setOpenNav(false);
+    };
+    window.addEventListener("resize", onResize);
+    return () => window.removeEventListener("resize", onResize);
   }, []);
- 
-  const navList = (
-    <ul className="flex items-center gap-3 bg-[#1c1c1c]/80 backdrop-blur-md p-2 rounded-full">
-      
-      {/* HOME */}
-      <li>
-        <Linkdom
-          to="Hero"
-          smooth
-          offset={-100}
-          duration={500}
-          onClick={() => setActive("home")}
-          className={`${navItemBase} ${
-            active === "home" ? navItemActive : navItemInactive
-          }`}
-        >
-          <Home className="w-5 h-5" />
 
-          {active === "home" && <span className="text-sm">Home</span>}
-        </Linkdom>
-      </li>
+  const handleNav = (event, to) => {
+    setOpenNav(false);
+    if (location.pathname !== "/") return;
+    event.preventDefault();
+    const id = to.split("#")[1];
+    if (id) {
+      document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+      window.history.replaceState(null, "", to);
+    } else {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      window.history.replaceState(null, "", "/");
+    }
+  };
 
-      {/* WORK */}
-      <li>
-        <Linkdom
-          to="Work"
-          smooth
-          offset={-180}
-          duration={500}
-          onClick={() => setActive("work")}
-          className={`${navItemBase} ${
-            active === "work" ? navItemActive : navItemInactive
-          }`}
-        >
-          <Briefcase className="w-5 h-5" />
+  const renderLinks = (mobile = false) =>
+    links.map((link) => (
+      <Link
+        key={link.label}
+        to={link.to}
+        onClick={(event) => handleNav(event, link.to)}
+        className={
+          mobile
+            ? "flex items-center justify-between border-b border-white/10 py-3 font-display text-2xl uppercase"
+            : "text-sm font-semibold text-ink/70 transition-colors hover:text-ink"
+        }
+      >
+        {link.label}
+        {mobile && <ArrowUpRight size={18} className="text-ink/50" />}
+      </Link>
+    ));
 
-          {active === "work" && (
-            <span className="text-sm">Work</span>
-          )}
-        </Linkdom>
-      </li>
+  const renderSocials = () =>
+    socials.map((social) => (
+      <a
+        key={social.label}
+        href={social.href}
+        target="_blank"
+        rel="noreferrer"
+        aria-label={social.label}
+        className="icon-circle"
+      >
+        <FontAwesomeIcon icon={social.icon} className="text-sm" />
+      </a>
+    ));
 
-      {/* ACHIEVEMENT */}
-      <li>
-        <Linkdom
-          to="Award"
-          smooth
-          offset={-200}
-          duration={500}
-          onClick={() => setActive("achievement")}
-          className={`${navItemBase} ${
-            active === "achievement" ? navItemActive : navItemInactive
-          }`}
-        >
-          <Award className="w-5 h-5" />
-
-          {active === "achievement" && (
-            <span className="text-sm">Achievement</span>
-          )}
-        </Linkdom>
-      </li>
-
-      {/* PROJECT */}
-      <li>
-        <Linkdom
-          to="Project"
-          smooth
-          offset={-150}
-          duration={500}
-          onClick={() => setActive("project")}
-          className={`${navItemBase} ${
-            active === "project" ? navItemActive : navItemInactive
-          }`}
-        >
-          <LayoutGrid className="w-5 h-5" />
-
-          {active === "project" && <span className="text-sm">Project</span>}
-        </Linkdom>
-      </li>
-
-    </ul>
-  );
- 
   return (
-      <Navbar className="sticky top-0 bg-black z-10 rounded-none px-4 py-2 lg:px-8 lg:py-4 border-none">
-        <div className="flex items-center justify-between">
-          <Typography className="text-xl lg:text-2xl font-bold tracking-wide text-white">
-            <Link to="/" className="hover:text-blue-500 transition">
-              ZFR
-            </Link>
-          </Typography>
-          <div className="hidden lg:flex absolute left-1/2 -translate-x-1/2">
-            {navList}
-          </div>
-          <IconButton
-            variant="text"
-            className="mb-5 mr-2 h-6 w-6 text-inherit hover:bg-transparent focus:bg-transparent active:bg-transparent lg:hidden"
-            ripple={false}
-            onClick={() => setOpenNav(!openNav)}
+    <header className="sticky top-0 z-50 border-b border-white/10 bg-mist">
+      <div className="mx-auto flex h-20 max-w-[1400px] items-center justify-between px-5 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:px-10">
+        <nav className="hidden items-center gap-7 lg:flex" aria-label="Main navigation">
+          {renderLinks()}
+        </nav>
+
+        <Link
+          to="/"
+          onClick={(event) => handleNav(event, "/")}
+          className="justify-self-start font-display text-2xl uppercase tracking-wide lg:justify-self-center"
+          aria-label="ZFR home"
+        >
+          ZFR<span className="text-accent">.</span>
+        </Link>
+
+        <div className="flex items-center justify-end gap-2">
+          <div className="hidden items-center gap-2 sm:flex">{renderSocials()}</div>
+          <a
+            href="mailto:zakifauzanrabb@gmail.com"
+            className="pill-dark hidden !px-4 !py-2 lg:inline-flex"
           >
-            {openNav ? (
-              <X className="h-6 w-6" />
-            ) : (
-              <Menu className="h-6 w-6" />
-            )}
-          </IconButton>
+            Hire Me! <ArrowUpRight size={15} />
+          </a>
+          <button
+            type="button"
+            onClick={() => setOpenNav((value) => !value)}
+            className="icon-circle lg:hidden"
+            aria-label={openNav ? "Close menu" : "Open menu"}
+            aria-expanded={openNav}
+            aria-controls="mobile-menu"
+          >
+            {openNav ? <X size={18} /> : <Menu size={18} />}
+          </button>
         </div>
-        <Collapse open={openNav}>
-          {navList}
-        </Collapse>
-      </Navbar>
+      </div>
+
+      {openNav && (
+        <div id="mobile-menu" className="border-t border-white/10 bg-mist px-5 pb-6 pt-2 lg:hidden">
+          <nav aria-label="Mobile navigation">{renderLinks(true)}</nav>
+          <div className="mt-5 flex items-center gap-2">
+            {renderSocials()}
+            <a href="mailto:zakifauzanrabb@gmail.com" className="pill-dark ml-auto">
+              Hire Me! <ArrowUpRight size={15} />
+            </a>
+          </div>
+        </div>
+      )}
+    </header>
   );
 }

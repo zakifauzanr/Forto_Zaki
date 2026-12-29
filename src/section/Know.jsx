@@ -3,45 +3,57 @@ import zaki2 from '../assets/zaki.jpg';
 import zaki4 from '../assets/zaki4.jpeg';
 import SectionTitle from '../component/atom/SectionTitle';
 
-export default function Know(){
-    return(
-        <div className='px-5 lg:px-40 my-3 w-full' data-aos="fade-up">
-            <div className='w-full flex justify-center my-3'>
-                <SectionTitle title="Other Experience" />
+const cards = [
+    {
+        image: zaki4,
+        title: 'Organization',
+        items: [
+            'Information System Association',
+            'Gerakan Mengajar Desa Kalimantan Timur',
+            'Badan Eksekutif Mahasiswa Fakultas Teknik',
+        ],
+    },
+    {
+        image: zaki,
+        title: 'Volunteer',
+        items: [
+            'Gerakan Mengajar Desa Kalimantan Timur',
+            'Earth Hour Balikpapan',
+        ],
+    },
+    {
+        image: zaki2,
+        title: 'International Conference',
+        items: [
+            'Delegates of Istanbul Youth Summit 2021',
+            'Delegates of International Wonderfull Education 2021',
+        ],
+    },
+];
+
+export default function Know() {
+    return (
+        <section className="mx-auto mt-16 max-w-[1400px] px-5 lg:mt-24 lg:px-10" data-aos="fade-up">
+            <SectionTitle ghost="Other" label="Beyond code" title="Other Experience" />
+
+            <div className="grid grid-cols-1 gap-4 md:grid-cols-3 lg:gap-5">
+                {cards.map((card) => (
+                    <article key={card.title} className="card overflow-hidden">
+                        <img className="h-52 w-full object-cover" src={card.image} alt="" />
+                        <div className="p-5 lg:p-6">
+                            <h3 className="font-display text-2xl uppercase leading-none">{card.title}</h3>
+                            <ul className="mt-4 space-y-2">
+                                {card.items.map((item) => (
+                                    <li key={item} className="flex items-start gap-2.5 text-sm leading-relaxed text-ink/65">
+                                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+                                        <span>{item}</span>
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
+                    </article>
+                ))}
             </div>
-            <div className="w-full grid grid-cols-1 lg:grid-cols-3 gap-4">
-                <div className='w-full glass p-3'>
-                    <img className='h-56 w-full object-cover' src={zaki4} alt="" /> 
-                    <div className='p-5'>
-                        <h1 className='font-mono text-lg font-semibold'>Organization</h1>
-                        <ul className='px-5 text-sm font-thin list-disc text-slate-300'>
-                            <li>Information System Association</li>
-                            <li>Gerakan Mengajar Desa Kalimantan Timur</li>
-                            <li>Badan Eksekutif Mahasiswa Fakultas Teknik</li>
-                        </ul>
-                    </div>
-                </div>
-                <div className='w-full glass p-3'>
-                    <img className='h-56 w-full object-cover' src={zaki} alt="" /> 
-                    <div className='p-5'>
-                        <h1 className='font-mono text-lg font-semibold'>Volunteer</h1>
-                        <ul className='px-5 text-sm list-disc font-thin text-slate-300'>
-                            <li>Gerakan Mengajar Desa Kalimantan Timur</li>
-                            <li>Earth Hour Balikpapan</li>
-                        </ul>
-                    </div>
-                </div>
-                <div className='w-full glass p-3'>
-                    <img className='h-56 w-full object-cover' src={zaki2} alt="" /> 
-                    <div className='p-5'>
-                        <h1 className='font-mono text-lg font-semibold'>International Conference</h1>
-                        <ul className='px-5 text-sm font-thin list-disc text-slate-300'>
-                            <li>Delegates of Istanbul Youth Summit 2021</li>
-                            <li>Delegates of International Wonderfull Education 2021</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    )
+        </section>
+    );
 }
