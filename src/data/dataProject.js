@@ -10,13 +10,14 @@ import sikab from '../assets/Project/sikab.png';
 import githubDashboard from '../assets/Project/project-dashboard.jpeg';
 import helpdesk from '../assets/Project/helpdesk.jpeg';
 import pesawat_sederhana from '../assets/Project/pesawat-sederhana.png';
+import petrolog_compro from '../assets/Project/petrolog-compro.png';
 
 const DataProject = [
     {
         id: 'dashboard-performance-inforsa',
         Nama: 'Dashboard Performance INFORSA',
         Deskripsi:`A web-based dashboard system designed to monitor and analyze the performance of members and the organizational structure over a period.`,
-        Tools:'React Vite JS, MySql, Tailwind CS, NodeJS, Express',
+        Tools:'React Vite JS, MySql, Tailwind CSS, NodeJS, Express',
         Link:'https://dashboard.inforsa-unmul.org',
         Mitra:'INFORSA UNMUL',
         Github:'',
@@ -28,7 +29,7 @@ const DataProject = [
         id: 'inforsa-website',
         Nama: 'INFORSA Website',
         Deskripsi:`Official website of INFORSA, the Information Systems student association under the Information Systems Study Program, Faculty of Engineering, Mulawarman University.`,
-        Tools:'React Vite JS, MySql, Tailwind CS, NodeJS, Express',
+        Tools:'React Vite JS, MySql, Tailwind CSS, NodeJS, Express',
         Link:'https://inforsa-unmul.org',
         Mitra:'INFORSA UNMUL',
         Github:'',
@@ -179,7 +180,6 @@ const DataProject = [
         Tipe:'Recent',
         Tahun: '2026',
         Gambar:githubDashboard,
-        Highlight: true,
     },
     {
         id: 'helpdesk',
@@ -197,13 +197,26 @@ const DataProject = [
         id: 'pesawat-sederhana',
         Nama: 'Interactive Education Simple Machines',
         Deskripsi:`An interactive website to help students learn physics topics about simple machines.`,
-        Tools:'React Vite JS, Tailwind CS',
+        Tools:'React Vite JS, Tailwind CSS',
         Link:'https://pesawat-sederhana-al-auliya.netlify.app/',
-        Mitra:'INFORSA UNMUL',
+        Mitra:'',
         Github:'https://github.com/zakifauzanr/interactive-teaching',
         Tipe:'Recent',
         Tahun: '2026',
         Gambar:pesawat_sederhana,
+    },
+    {
+        id: 'company-profile-petrolog',
+        Nama: 'Company Profile PT Petrolog Indah',
+        Deskripsi:`Modern corporate website for PT Petrolog Indah to showcase its company profile, services, operational capabilities, and commitment to Quality, Safety, Health, and Environment (QSHE).`,
+        Tools:'Next JS, PostgreSQL, Prisma, Tailwind CSS',
+        Link:'https://www.petrolog-indah.com/',
+        Mitra:'PT Petrolog Indah',
+        Github:'',
+        Tipe:'Iternship',
+        Tahun: '2026',
+        Gambar:petrolog_compro,
+        Highlight: true,
     },
 
 ]
