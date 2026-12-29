@@ -19,7 +19,7 @@ export default function Project() {
             />
 
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:gap-5">
-                {DataProject.slice(-4).map((item, idx) => (
+                {DataProject.slice(-4).reverse.map((item, idx) => (
                     <ProjectCard key={item.id} item={item} eager={idx < 2} />
                 ))}
             </div>
