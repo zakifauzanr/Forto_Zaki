@@ -29,7 +29,7 @@ export default function Main() {
                                 <span className="text-base" aria-hidden="true">👋</span>
                                 Hi, I&apos;m Zaki Fauzan Rabbani
                             </p>
-                            <h1 className="mt-4 font-display text-[3.4rem] uppercase leading-[0.86] sm:text-7xl lg:text-[5.4rem] xl:text-[6.4rem]">
+                            <h1 className="mt-4 font-display text-[2.2rem] uppercase leading-[1] sm:text-6xl lg:text-[5rem]">
                                 Software Engineering,
                                 <br />
                                 System Integration<span className="text-accent">&</span> AI.
