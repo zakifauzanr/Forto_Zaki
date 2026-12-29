@@ -30,9 +30,9 @@ export default function Main() {
                                 Hi, I&apos;m Zaki Fauzan Rabbani
                             </p>
                             <h1 className="mt-4 font-display text-[3.4rem] uppercase leading-[0.86] sm:text-7xl lg:text-[5.4rem] xl:text-[6.4rem]">
-                                Fullstack web,
+                                Software Engineering,
                                 <br />
-                                automation <span className="text-accent">&</span> ai.
+                                System Integration<span className="text-accent">&</span> AI.
                             </h1>
                             <p className="mt-6 max-w-xl text-sm leading-relaxed text-ink/65 sm:text-base">
                                 Information Systems graduate based in Balikpapan, East Borneo. I build and optimize
