@@ -60,7 +60,7 @@ export default function ProjectDetail() {
     : [];
 
   return (
-    <section className="mx-auto min-h-screen max-w-[1200px] px-5 pb-8 pt-6 lg:px-10">
+    <section className="mx-auto min-h-screen max-w-[1400px] px-5 pb-8 pt-6 lg:px-10">
       <button
         type="button"
         onClick={() => navigate(-1)}

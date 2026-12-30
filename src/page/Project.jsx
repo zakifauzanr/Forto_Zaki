@@ -58,7 +58,7 @@ export default function Project() {
     DataProject.filter((item) => item.Tipe === 'Organization')
   );
   const companies = withoutHighlight(
-    DataProject.filter((item) => item.Tipe === 'Internship')
+    DataProject.filter((item) => item.Tipe === 'Company')
   );
   const recent = withoutHighlight(
     DataProject.filter((item) => item.Tipe === 'Recent')
@@ -114,7 +114,7 @@ export default function Project() {
         <ProjectGroup
           index="02"
           title="Company Projects"
-          note="Internships & company builds"
+          note="Company builds"
           count={companies.length}
         >
           <div className="space-y-3">
