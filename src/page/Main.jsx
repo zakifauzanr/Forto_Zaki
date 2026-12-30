@@ -29,10 +29,10 @@ export default function Main() {
                                 <span className="text-base" aria-hidden="true">👋</span>
                                 Hi, I&apos;m Zaki Fauzan Rabbani
                             </p>
-                            <h1 className="mt-4 font-display text-[2.2rem] uppercase leading-[1] sm:text-6xl lg:text-[5rem]">
+                            <h1 className="mt-4 font-display text-[2.2rem] uppercase leading-[1] sm:text-6xl lg:text-[4.8rem]">
                                 Software Engineering,
                                 <br />
-                                System Integration<span className="text-accent">&</span> AI.
+                                System Integration <span className="text-accent">&</span> AI.
                             </h1>
                             <p className="mt-6 max-w-xl text-sm leading-relaxed text-ink/65 sm:text-base">
                                 Information Systems graduate based in Balikpapan, East Borneo. I build and optimize
@@ -100,10 +100,10 @@ export default function Main() {
                                     </div>
                                 </div>
                                 <span className="absolute left-0 top-10 -rotate-6 rounded-full bg-primary px-4 py-2 text-xs font-semibold text-white">
-                                    Fullstack developer
+                                    Software Engineer
                                 </span>
                                 <span className="absolute right-0 top-[42%] rotate-6 rounded-full bg-primary px-4 py-2 text-xs font-semibold text-white">
-                                    AI &amp; automation
+                                    System Integration &amp; AI
                                 </span>
                                 <span
                                     aria-hidden="true"
