@@ -30,14 +30,13 @@ export default function Main() {
                                 Hi, I&apos;m Zaki Fauzan Rabbani
                             </p>
                             <h1 className="mt-4 font-display text-[2.2rem] uppercase leading-[1] sm:text-6xl lg:text-[4.8rem]">
-                                Software Engineering,
+                                Software Engineer
                                 <br />
-                                System Integration <span className="text-accent">&</span> AI.
+                                <span className="text-accent">&</span> Solution Architect.
                             </h1>
-                            <p className="mt-6 max-w-xl text-sm leading-relaxed text-ink/65 sm:text-base">
-                                Information Systems graduate based in Balikpapan, East Borneo. I build and optimize
-                                web applications, automation tools, and AI-driven systems that make daily operations
-                                simpler.
+                            <p className="mt-6 max-w-2xl text-sm leading-relaxed text-ink/65 sm:text-base text-justify">
+                                Software Engineer based in Balikpapan, East Borneo. Designing system solutions, connecting technologies, 
+                                and leveraging AI to transform complex business needs into practical and scalable systems.
                             </p>
                             <div className="mt-8 flex flex-wrap items-center gap-3">
                                 <a href="#projects" className="pill-dark">
@@ -103,7 +102,7 @@ export default function Main() {
                                     Software Engineer
                                 </span>
                                 <span className="absolute right-0 top-[42%] rotate-6 rounded-full bg-primary px-4 py-2 text-xs font-semibold text-white">
-                                    System Integration &amp; AI
+                                    Solution Architect
                                 </span>
                                 <span
                                     aria-hidden="true"
@@ -113,7 +112,7 @@ export default function Main() {
                                 </span>
                                 <div className="relative z-20 mx-auto -mt-8 w-[calc(100%-2rem)] max-w-[280px] rounded-3xl bg-panel p-5 shadow-[0_24px_60px_-25px_rgba(0,0,0,0.85)] ring-1 ring-white/10 sm:absolute sm:-bottom-10 sm:-left-10 sm:mt-0">
                                     <p className="text-sm font-semibold leading-snug">
-                                        1+ year building reliable web products, automation &amp; AI tools.
+                                        1+ year building reliable digital products &amp; integrated systems.
                                     </p>
                                     <a
                                         href="mailto:zakifauzanrabb@gmail.com"
